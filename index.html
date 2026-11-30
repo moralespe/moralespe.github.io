@@ -516,6 +516,19 @@
       margin: 0 0 .6rem
     }
 
+    .skill-icons {
+      display: flex;
+      justify-content: center;
+      gap: .75rem;
+      margin: 0 0 .8rem
+    }
+
+    .skill-icons img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain
+    }
+
     .resume-col p {
       font-family: var(--serif);
       font-size: 1.12rem;
@@ -665,11 +678,20 @@
           </div>
           <div class="resume-col">
             <h3>Tools</h3>
-            <p>I work mostly in Python, R and SQL, with pandas, scikit-learn and PyTorch for analysis and modeling. I
-              use Git for version control, Jupyter for exploration, LaTeX for writing, and Tableau to share results.</p>
+            <div class="skill-icons">
+              <img src="assets/logos/python.png" alt="Python">
+              <img src="assets/logos/sql.png" alt="SQL">
+            </div>
+            <p>I work mostly in Python and SQL, with pandas and scikit-learn for analysis and basic modeling. I
+              use Git for version control, Jupyter for exploration, LaTeX for writing, Notion and PowerBI to share
+              results.</p>
           </div>
           <div class="resume-col">
             <h3>Skills</h3>
+            <div class="skill-icons">
+              <img src="assets/logos/teacher.png" alt="Teaching">
+              <img src="assets/logos/probability.png" alt="Probability">
+            </div>
             <p>Statistical modeling, probability, data analysis. I can approach unfamiliar problems mathematically,
               identify the relevant structure of real data, develop a solution, analyze the results, and explain the
               conclusions to people without a mathematical background.</p>
@@ -687,48 +709,78 @@
         <!-- Each project states the question, the method, and the result. -->
         <div class="projects">
           <article class="item project">
-            <figure class="pimg"><img src="assets/projects/project1.jpg" alt="Project 1 screenshot"
-                onerror="this.closest('figure').hidden=true"></figure>
-            <div class="pbody">
-              <h3>Climate Sensor and Satellite Data Analysis - ManglarIA (WWF)</h3>
-              <p class="meta">[Dataset or domain] · [Year]</p>
-              <p>Question you asked, method you used, and the result with a number if you have one.</p>
-              <div class="tags"><span>Python</span><span>Google Cloud Platform</span><span>Terraform</span></div>
-              <p style="margin-top:.8rem"><a href="https://github.com/your-username/repo">Code</a> · <a
-                  href="#">Write-up</a></p>
-            </div>
-          </article>
-          <article class="item project reverse">
-            <figure class="pimg"><img src="assets/projects/project2.jpg" alt="Project 2 screenshot"
+            <figure class="pimg" style="transform:scale(1.1); transform-origin:center; margin-right:1.5rem;"><img
+                src="assets/Projects/project2.png" alt="Project 2 screenshot"
                 onerror="this.closest('figure').hidden=true"></figure>
             <div class="pbody">
               <h3>AC Transit On Time Performance Analysis</h3>
-              <p class="meta">[Dataset or domain] · [Year]</p>
-              <p>Question you asked, method you used, and the result with a number if you have one.</p>
-              <div class="tags"><span>Python</span><span>polars</span><span>DuckDB</span><span>SQL</span></div>
-              <p style="margin-top:.8rem"><a href="https://github.com/your-username/repo">Code</a></p>
-            </div>
-          </article>
-          <article class="item project">
-            <figure class="pimg"><img src="assets/projects/project3.jpg" alt="Project 3 screenshot"
-                onerror="this.closest('figure').hidden=true"></figure>
-            <div class="pbody">
-              <h3>YouTube Trending Channel Analysis</h3>
-              <p class="meta">[Dataset or domain] · [Year]</p>
-              <p>Question you asked, method you used, and the result with a number if you have one.</p>
-              <div class="tags"><span>Python</span><span>pandas</span><span>NumPy</span><span>scikit-learn</span></div>
-              <p style="margin-top:.8rem"><a href="#">Live demo</a></p>
+              <p class="meta">September 2026 - Present</p>
+              <p>How on time is AC Transit's Tempo Line 1T, and when does it fall behind? </p>
+
+              <p>I processed Sep–Nov 2026 GTFS-RT
+                vehicle-position data from a 1.44 TB open-data archive and built a bronze/silver/gold data pipeline
+                in SQL (DuckDB) to turn the snapshots into stop-level arrivals.
+
+                I analyzed on-time performance metrics for a pilot route, finding that 64.0% of buses arrived within 5
+                minutes of schedule, 27.8% were late and 8.2% early, and on-time performance dropped to 59.6% between
+                19:00 and 22:00.</p>
+              <div class="tags"><span>Python</span><span>pandas</span><span>DuckDB</span><span>SQL</span></div>
+              <p style="margin-top:.8rem"><a
+                  href="https://pedro-morales.notion.site/How-On-Time-Is-AC-Transit-s-Tempo-Line-1T-424acfb19ac881928b27f02c1b1f64f4?source=copy_link">View
+                  Project</a></p>
             </div>
           </article>
           <article class="item project reverse">
-            <figure class="pimg"><img src="assets/projects/project2.jpg" alt="Project 2 screenshot"
+            <figure class="pimg"><img src="assets/Projects/project3.png" alt="Project 3 screenshot"
+                onerror="this.closest('figure').hidden=true"></figure>
+            <div class="pbody">
+              <h3>YouTube Trending Channel Analysis</h3>
+              <p class="meta">June 2026 - September 2026</p>
+              <p>What makes a YouTube channel trend again and again?</p>
+
+              <p>I aggregated 105K+ video records from a 20 GB Kaggle dataset into 19K+ channels with SQL (DuckDB) and
+                pandas, engineered
+                channel-level features, and trained scikit-learn classifiers on an imbalanced target (17.3% positive).
+                I studied the what drives trending likelihood analyzing video upload frequency, finding that that daily
+                versus weekly uploads were associated with only a 1.8-percentage-point increase in trending likelihood.
+              </p>
+              <div class="tags"><span>Python</span><span>pandas</span><span>NumPy</span><span>scikit-learn</span></div>
+              <p style="margin-top:.8rem"><a
+                  href="https://pedro-morales.notion.site/What-Makes-a-YouTube-Channel-Trend-Again-and-Again-420acfb19ac881168d72c1ca84c09352?source=copy_link">View
+                  Project</a></p>
+            </div>
+          </article>
+          <article class="item project">
+            <figure class="pimg" style="max-width:70%; margin:0 auto;"><img src="assets/Projects/project1.jpg"
+                alt="Project 1 screenshot" onerror="this.closest('figure').hidden=true"></figure>
+            <div class="pbody">
+              <h3>Climate Sensor and Satellite Data Analysis - ManglarIA (World Wildlife Fund)</h3>
+              <p class="meta">August 2025 - May 2026</p>
+              <p>How can the World Wildlife Fund (WWF) turn satellite and climate sensor data into actionable insights
+                to inform mangrove
+                conservation?</p>
+
+              <p>I partnered with the WWF to analyze satellite and climate sensor data. I built and automated a cloud
+                ingestion pipeline (Python, SQL, BigQuery, Earth Engine), then cataloged 13 multi-source datasets into
+                raw, cleaned and production-ready layers. The group presented the results to WWF directors and corporate
+                partners.</p>
+              <div class="tags"><span>Python</span><span>Google Cloud Platform</span><span>SQL</span></div>
+              <p style="margin-top:.8rem"><a
+                  href="https://www.worldwildlife.org/our-work/oceans/mangroves/manglaria-using-artificial-intelligence-to-save-mangroves-in-a-changing-climate/">Project</a>
+                · <a href="#">Poster</a></p>
+            </div>
+          </article>
+          <article class="item project reverse">
+            <figure class="pimg"><img src="assets/projects/project4.jpg" alt="Project 4 screenshot"
                 onerror="this.closest('figure').hidden=true"></figure>
             <div class="pbody">
               <h3>Mathematical Research</h3>
-              <p class="meta">[Dataset or domain] · [Year]</p>
-              <p>Question you asked, method you used, and the result with a number if you have one.</p>
-              <div class="tags"><span>R</span><span>Bayesian</span></div>
-              <p style="margin-top:.8rem"><a href="https://github.com/your-username/repo">Code</a></p>
+              <p class="meta">Scattering Theory · May 2024 - Present</p>
+              <p>I study scattering theory, which studies how waves and particles interact with obstacles or potentials.
+                More specifically, I study asymptotics of solutions to the wave equation in the obstacle problem
+                setting in two dimensions. </p>
+              <div class="tags"><span>PDEs</span><span>Scattering Theory</span></div>
+              <p style="margin-top:.8rem"><a href="https://arxiv.org/abs/2507.03140">Publications</a></p>
             </div>
           </article>
         </div>
