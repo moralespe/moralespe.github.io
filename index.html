@@ -738,11 +738,14 @@
               <p class="meta">June 2026 - September 2026</p>
               <p>What makes a YouTube channel trend again and again?</p>
 
-              <p>I aggregated 105K+ video records from a 20 GB Kaggle dataset into 19K+ channels with SQL (DuckDB) and
-                pandas, engineered
-                channel-level features, and trained scikit-learn classifiers on an imbalanced target (17.3% positive).
-                I studied the what drives trending likelihood analyzing video upload frequency, finding that that daily
-                versus weekly uploads were associated with only a 1.8-percentage-point increase in trending likelihood.
+              <p>I extracted 86K+ US trending records from a 20 GB Kaggle dataset with SQL (DuckDB) and used pandas to
+                build a dataset of 3,767 channels, with features taken only from each channel's first trending day to
+                prevent data leakage. I then trained scikit-learn classifiers to predict whether a channel would trend
+                again with a new video within 90 days (31.6% did). The final Logistic Regression model reached a PR-AUC
+                of 0.437 on unseen channels, versus 0.316 for random guessing. Content category and upload frequency
+                were most associated with trending again, while subscriber count added little. Channels posting about
+                1.5–5 videos per week trended again more often than weekly uploaders (38.2% vs. 29.9%), with no
+                significant further gain from daily posting.
               </p>
               <div class="tags"><span>Python</span><span>pandas</span><span>NumPy</span><span>scikit-learn</span></div>
               <p style="margin-top:.8rem"><a
