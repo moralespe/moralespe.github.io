@@ -731,18 +731,18 @@
             </div>
           </article>
           <article class="item project reverse">
-            <figure class="pimg"><img src="assets/Projects/project3.png" alt="Project 3 screenshot"
+            <figure class="pimg" style="transform:scale(1.1); transform-origin:center; margin-right:1.5rem;"><img
+                src="assets/Projects/project3.png" alt="Project 3 screenshot"
                 onerror="this.closest('figure').hidden=true"></figure>
             <div class="pbody">
               <h3>YouTube Trending Channel Analysis</h3>
-              <p class="meta">June 2026 - September 2026</p>
+              <p class="meta">June 2026 - December 2026</p>
               <p>What makes a YouTube channel trend again and again?</p>
 
               <p>I extracted 86K+ US trending records from a 20 GB Kaggle dataset with SQL (DuckDB) and used pandas to
                 build a dataset of 3,767 channels, with features taken only from each channel's first trending day to
                 prevent data leakage. I then trained scikit-learn classifiers to predict whether a channel would trend
-                again with a new video within 90 days (31.6% did). The final Logistic Regression model reached a PR-AUC
-                of 0.437 on unseen channels, versus 0.316 for random guessing. Content category and upload frequency
+                again with a new video within 90 days (31.6% did). Content category and upload frequency
                 were most associated with trending again, while subscriber count added little. Channels posting about
                 1.5–5 videos per week trended again more often than weekly uploaders (38.2% vs. 29.9%), with no
                 significant further gain from daily posting.
@@ -768,9 +768,8 @@
                 raw, cleaned and production-ready layers. The group presented the results to WWF directors and corporate
                 partners.</p>
               <div class="tags"><span>Python</span><span>Google Cloud Platform</span><span>SQL</span></div>
-              <p style="margin-top:.8rem"><a
-                  href="https://www.worldwildlife.org/our-work/oceans/mangroves/manglaria-using-artificial-intelligence-to-save-mangroves-in-a-changing-climate/">Project</a>
-                · <a href="#">Poster</a></p>
+              <p style="margin-top:.8rem"><a href="https://datamine.purdue.edu/world-wildlife-fund/">Project</a>
+                <!-- · <a href="#">Poster</a></p> -->
             </div>
           </article>
           <article class="item project reverse">
